@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TravelDream</title>
+    <link
+      rel="shortcut icon"
+      href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3IvcIaPz9Xoxw1a5rtcxEMFt0dpwWPuJa7w&s"
+      type="image/x-icon"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">TravelDream</a>
+
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#destinations">Destinations</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ================= HERO VIDEO ================= -->
+    <header class="hero-video vh-100 position-relative overflow-hidden">
+      <video
+        autoplay
+        muted
+        loop
+        playsinline
+        class="position-absolute w-100 h-100 object-fit-cover"
+      >
+        <source
+          src="./Turquoise Blue Maldives Travel Video Feed Ad.mp4"
+          type="video/mp4"
+        />
+      </video>
+
+      <div class="overlay"></div>
+
+      <div
+        class="container h-100 position-relative d-flex align-items-center justify-content-center text-center text-white"
+      >
+        <div>
+          <h1 class="display-4 fw-bold">Explorez le monde</h1>
+          <p class="lead">Des voyages inoubliables vous attendent</p>
+          <a href="#destinations" class="btn btn-primary btn-lg">Découvrir</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= DESTINATIONS ================= -->
+    <section id="destinations" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">Nos Destinations</h2>
+
+        <div class="row g-4">
+          <!-- Maldives -->
+          <div class="col-md-4">
+            <div class="card card-hover shadow-sm h-100">
+              <img
+                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Maldives</h5>
+                <p class="card-text">Plages paradisiaques et détente totale.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Paris -->
+          <div class="col-md-4">
+            <div class="card card-hover shadow-sm h-100">
+              <img
+                src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Paris</h5>
+                <p class="card-text">Culture, romance et histoire.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dubai -->
+          <div class="col-md-4">
+            <div class="card card-hover shadow-sm h-100">
+              <img
+                src="https://images.unsplash.com/photo-1548013146-72479768bada"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Dubaï</h5>
+                <p class="card-text">Luxe et modernité.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- OMRA -->
+          <div class="col-md-4">
+            <div class="card card-hover shadow-sm h-100">
+              <img
+                src="https://azuratour.com/wp-content/uploads/2026/01/1-1.webp"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Omra</h5>
+                <p class="card-text">Voyage spirituel vers La Mecque.</p>
+                <span class="badge bg-success">Spirituel</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CAMPING -->
+          <div class="col-md-4">
+            <div class="card card-hover shadow-sm h-100">
+              <img
+                src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Camping</h5>
+                <p class="card-text">Aventure et nature en plein air.</p>
+                <span class="badge bg-warning text-dark">Aventure</span>
+              </div>
+            </div>
+          </div>
+          <!-- Bali -->
+          <div class="col-md-4">
+            <div class="card card-hover shadow-sm h-100">
+                <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98" class="card-img-top" alt="Bali">
+                <div class="card-body">
+                    <h5 class="card-title">Bali</h5>
+                    <p class="card-text">Plages, rizières et temples pour un séjour exotique complet.</p>
+                    <span class="badge bg-info">Exotique</span>
+                </div>
+            </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!------------Pourquoi nos choisir---------->
+    <section class="why-us-section text-white py-5">
+      <div class="overlay"></div>
+      <div class="container position-relative">
+        <h2 class="text-center mb-5">Pourquoi nous choisir ?</h2>
+
+        <div class="row g-4 text-center">
+          <div class="col-md-3">
+            <div class="card h-100 shadow-sm p-4 card-hover">
+              <i class="bi bi-globe fs-1 text-primary mb-3"></i>
+              <h5>Destinations variées</h5>
+              <p>Plus de 120 destinations à travers le monde.</p>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="card h-100 shadow-sm p-4 card-hover">
+              <i class="bi bi-shield-check fs-1 text-success mb-3"></i>
+              <h5>Sécurité garantie</h5>
+              <p>Voyages organisés en toute sécurité.</p>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="card h-100 shadow-sm p-4 card-hover">
+              <i class="bi bi-headset fs-1 text-warning mb-3"></i>
+              <h5>Support 24/7</h5>
+              <p>Une équipe toujours à votre écoute.</p>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="card h-100 shadow-sm p-4 card-hover">
+              <i class="bi bi-cash-coin fs-1 text-danger mb-3"></i>
+              <h5>Meilleurs prix</h5>
+              <p>Rapport qualité/prix imbattable,le luxe accessible à tous.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-------------Testimonials----------->
+    <section class="testimonials-section py-5">
+      <div class="container">
+          
+      
+        <h2 class="text-center mb-5">Avis de nos clients</h2>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card shadow-sm h-100 p-4 card-hover">
+              <p>"Une expérience incroyable ! Organisation parfaite."</p>
+              <div class="text-warning mb-2">★★★★★</div>
+              <h6 class="mb-0">Ahmed Ben Ali</h6>
+              <small class="text-muted">Voyage Omra</small>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card shadow-sm h-100 p-4 card-hover">
+              <p>"Le camping était magique, je recommande !"</p>
+              <div class="text-warning mb-2">★★★★★</div>
+              <h6 class="mb-0">Sarra Mhiri</h6>
+              <small class="text-muted">Camping</small>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card shadow-sm h-100 p-4 card-hover">
+              <p>"Service professionnel et destinations magnifiques."</p>
+              <div class="text-warning mb-2">★★★★★</div>
+              <h6 class="mb-0">Youssef Trabelsi</h6>
+              <small class="text-muted">Dubaï</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!----------CTA------------>
+    <section class="cta-section text-white text-center">
+      <div class="overlay"></div>
+      <div class="container position-relative py-5">
+
+      <div class="container position-relative py-5">
+        <h2 class="display-6 fw-bold mb-3">
+          Prêt pour votre prochaine aventure ?
+        </h2>
+        <p class="lead mb-4">
+          Réservez dès maintenant et vivez une expérience unique
+        </p>
+        <a href="#contact" class="btn btn-primary btn-lg px-5"
+          >Réserver maintenant</a
+        >
+      </div>
+    </section>
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="contact-section text-white">
+      <div class="overlay"></div>
+
+      <div class="container position-relative py-5">
+        <h2 class="text-center mb-4">Contactez-nous</h2>
+
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <form class="row g-3 bg-white text-dark p-4 rounded shadow-lg">
+              <div class="col-md-6">
+                <label class="form-label">Nom</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Votre nom"
+                />
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Votre email"
+                />
+              </div>
+
+              <div class="col-12">
+                <label class="form-label">Destination</label>
+                <select class="form-select">
+                  <option>Maldives</option>
+                  <option>Paris</option>
+                  <option>Dubaï</option>
+                  <option>Omra</option>
+                  <option>Camping</option>
+                  <option>Bali</option>
+                </select>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="4"></textarea>
+              </div>
+
+              <div class="col-12 text-center">
+                <button class="btn btn-primary btn-lg px-5">Envoyer</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-dark text-white text-center py-4">
+      <p>&copy; 2026 TravelDream</p>
+      <div>
+        <i class="bi bi-facebook me-3"></i>
+        <i class="bi bi-instagram me-3"></i>
+        <i class="bi bi-twitter"></i>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
